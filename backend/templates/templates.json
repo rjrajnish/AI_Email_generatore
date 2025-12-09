@@ -1,0 +1,28 @@
+[
+  {
+    "template_id": "marketing_welcome",
+    "category": "Marketing",
+    "title": "Welcome - New user onboarding",
+    "vars": [
+      "name",
+      "company",
+      "product",
+      "offer_days",
+      "call_to_action"
+    ],
+    "draft": "Subject: Welcome to {{company}} \u2014 get started with {{product}}\\n\\nHi {{name}},\\n\\nWelcome to {{company}}! We're excited to have you. As a welcome gift, enjoy {{offer_days}} days of premium features. {{call_to_action}}\\n\\nBest,\\nThe {{company}} Team"
+  },
+  {
+    "template_id": "txn_order_confirmation",
+    "category": "Transactional",
+    "title": "Order Confirmation",
+    "vars": [
+      "name",
+      "order_id",
+      "items",
+      "amount",
+      "support_link"
+    ],
+    "draft": "Subject: Your Order {{order_id}}\\n\\nHi {{name}},\\n\\nThank you for your purchase. Items: {{items}}. Amount: {{amount}}. If you have any questions visit {{support_link}}.\\n\\nThanks,\\nTeam"
+  }
+]
